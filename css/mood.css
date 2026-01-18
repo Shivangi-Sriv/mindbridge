@@ -1,0 +1,63 @@
+body {
+  background: #046648;
+  min-height: 100vh;
+  color: #fdfce9;
+
+}
+h2{
+    text-align: center;
+}
+.header-title{
+  color:black;
+}
+.mood-buttons{
+  display: flex;
+  justify-content: center;
+  gap: 100px;
+  margin: 30px 0;
+}
+#save-mood-btn{
+    width: 300px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+}
+h3{
+    text-align: center;
+}
+.heading{
+    display: flex;
+    justify-content: space-between;
+}
+
+.mood-circle {
+  display: flex;
+  flex-direction: column;   
+  align-items: center;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  
+  justify-content: center;
+  cursor: pointer;
+  font-size: 125px;
+}
+
+.mood-circle.selected {
+  outline: 4px solid black;
+}
+
+.mood-option{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#past-moods {
+  min-height: 150px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+#circle-share-box{
+  display: none;
+}

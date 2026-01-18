@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Circle | MindBridge</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/circle-landing.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <button id="sidebar-toggle">☰</button>
+    </div>
+
+    <div class="header-center">
+      <span class="header-title active">CIRCLE PAGE</span>
+    </div>
+
+    <div class="header-right">
+      <button onclick="window.location.href='circles.html'">← Back</button>
+    </div>
+  </header>
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar open">
+      <div class="sidebar-profile" onclick="window.location.href='profile.html'">
+        <div class="avatar" id="sidebar-avatar"></div>
+        <p id="sidebar-username">username</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item ">Dashboard</a>
+        <a href="circles.html" class="nav-item active">Circles</a>
+        <a href="mood.html" class="nav-item">Moods</a>
+        <a href="journal.html" class="nav-item">Journals</a>
+        <a href="posts.html" class="nav-item">Posts</a>
+      </nav>
+
+      <button class="logout-btn" id="logout-btn">Logout</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="circle-header">
+      <div id="circle-profile"></div>
+        <h2 id="circle-title">Loading...</h2>
+      </div>
+
+      <p id="circle-description"></p>
+      <p id="circle-tags" class="muted"></p>
+      <p id="circle-visibility" class="muted"></p>
+
+      <!-- JOIN / REQUEST / LEAVE BAR -->
+      <div id="join-bar" class="join-bar" style="display:none;">
+        <button id="join-btn"></button>
+      </div>
+
+      <hr>
+
+      <div class="stats-row">
+        <div id="posts-card" class="stat-card">
+          <strong id="posts-count">0</strong><br>Posts
+        </div>
+        <div id="members-card" class="stat-card">
+          <strong id="members-count">0</strong><br>Members
+        </div>
+        <div id="admins-card" class="stat-card">
+          <strong id="admins-count">0</strong><br>Admins
+        </div>
+      </div>
+      <br>
+      <hr>
+
+      <br>
+
+      <h3>Resources</h3>
+      <div id="resources-list">
+        <p class="muted">No resources added yet.</p>
+      </div>
+
+      <!-- ADMIN CONTROLS -->
+      <div id="admin-controls" class="admin-box" style="display:none;">
+        <h3>Admin Controls</h3>
+
+        <div id="admin-actions" style="margin-top:12px; display:none;">
+          <button id="edit-circle-btn">Edit Circle Details</button>
+          <br><br>
+          <button id="circle-activity-btn" style="position:relative;">Circle Activity <span
+        id="activity-badge"
+        style="
+          display:none;
+          position:absolute;
+          top:-6px;
+          right:-6px;
+          background:red;
+          color:white;
+          border-radius:50%;
+          padding:2px 6px;
+          font-size:12px;
+          font-weight:bold;
+        "
+      ></span>
+    </button>
+        </div>
+      </div>      
+
+
+    </main>
+  </div>
+  <script src="js/circle-landing.js" type="module"></script>
+  <script src="js/sidebar.js" type="module"></script>
+</body>
+</html>

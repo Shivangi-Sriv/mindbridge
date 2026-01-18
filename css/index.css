@@ -1,0 +1,87 @@
+body {
+  background: linear-gradient(to bottom, #002014, #046648);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+h1 {
+  margin-top: 2rem;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+  color: #fdfce9;
+}
+h2{
+    margin-top: 9px;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 400;
+    color: #fdfce9;
+}
+.login-container {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+#show-signup,
+#show-login {
+  width: 360px;     
+  height: 90px;     
+  font-size: 1.1rem;
+  font-family: 'Anton', sans-serif;
+  font-size: 24px;   
+  letter-spacing: 1.2px; 
+
+}
+
+/*--------SIGNUP BUTTON------------- */
+#show-signup {
+  background-color: #fdfce9;
+  color: #0f1f1a;
+  border: none;
+  margin-bottom: 1rem;
+}
+#show-signup:hover {
+  transform: translateY(-2px);
+}
+
+/* ---------- LOGIN BUTTON ---------- */
+#show-login {
+  background-color: transparent;
+  color: #E7ECEB;
+  border: 11px solid #98f7d0;
+}
+
+#show-login:hover {
+  background-color: rgba(111, 175, 149, 0.12);
+}
+
+/* ---------- FORM BUTTONS ---------- */
+#signup-btn,
+#login-btn
+{
+  background-color: #4ADE80;
+  color: #0F1F1A;
+  border: none;
+}
+
+#signup-btn:hover,
+#login-btn:hover,
+#signup-back-btn,
+#login-back-btn:hover {
+  transform: translateY(-1px);
+}
+
+/* ---------- FORM CONTAINERS ---------- */
+#signup-form,
+#login-form {
+  margin-top: 0rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+textarea, input, select {
+  width: 300px;
+  padding: 8px;
+}

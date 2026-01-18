@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Circles | MindBridge</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/circles.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+</head>
+<body>
+  <!-- ================= HEADER ================= -->
+  <header class="app-header">
+    <div class="header-left">
+      <button id="sidebar-toggle">☰</button>
+    </div>
+
+    <div class="header-center">
+      <span class="header-title active">CIRCLES</span>
+    </div>
+
+    <div class="header-right">
+      <button class="create-circle-btn" onclick="window.location.href='circle-create.html'">+ Create Circle</button>
+    </div>
+  </header>
+
+  <!-- ================= LAYOUT ================= -->
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar open">
+      <div class="sidebar-profile" onclick="window.location.href='profile.html'">
+        <div class="avatar" id="sidebar-avatar"></div>
+        <p id="sidebar-username">username</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item ">Dashboard</a>
+        <a href="circles.html" class="nav-item active">Circles</a>
+        <a href="mood.html" class="nav-item">Moods</a>
+        <a href="journal.html" class="nav-item">Journals</a>
+        <a href="posts.html" class="nav-item">Posts</a>
+      </nav>
+
+      <button class="logout-btn" id="logout-btn">Logout</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <!-- SEARCH -->
+      <input
+        type="text"
+        id="circle-search"
+        placeholder="Search circles..."
+        style="margin-bottom:16px;width:300px;"
+      >
+      <!-- TAG FILTERS -->
+      <div id="tag-filters" style="margin-bottom:16px;"></div>
+
+
+      <!-- MY CIRCLES -->
+      <h3>My Circles</h3>
+      <div id="my-circles-grid" class="circle-grid"></div>
+      <br>
+      <hr>
+
+      <!-- ALL CIRCLES -->
+       <br>
+      <h3>All Circles</h3>
+
+      <div id="circle-grid" class="circle-grid"></div>
+
+      <br>
+
+      
+
+    </main>
+  </div>
+
+  
+  <script src="js/circles.js" type="module"></script>
+  <script src="js/sidebar.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+.request-card {
+  border: 1px solid #ccc;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.request-actions {
+  margin-top: 8px;
+}
+
+.request-actions button {
+  margin-right: 8px;
+}

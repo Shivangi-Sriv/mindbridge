@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mood Log | MindBridge</title>
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Anton&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/mood.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <button id="sidebar-toggle" class="sidebar-toggle">☰</button>
+    </div>
+
+    <div class="header-center">
+      <span class="header-title active">MOODS</span>
+    </div>
+
+    <div class="header-right">
+    </div> 
+  </header>
+
+  <!-- ================= LAYOUT ================= -->
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar open">
+      <div class="sidebar-profile" onclick="window.location.href='profile.html'">
+        <div class="avatar" id="sidebar-avatar"></div>
+        <p id="sidebar-username">username</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item">Dashboard</a>
+        <a href="circles.html" class="nav-item">Circles</a>
+        <a href="mood.html" class="nav-item active">Moods</a>
+        <a href="journal.html" class="nav-item">Journals</a>
+        <a href="posts.html" class="nav-item">Posts</a>
+      </nav>
+
+      <button class="logout-btn" id="logout-btn">Logout</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <h2>Today's Mood</h2>
+    <br>
+    <div class="heading">
+      <p id="today-date"></p>
+      
+    </div>
+    <br>
+    
+
+    MOOD BUTTONS
+    <div class="mood-buttons">
+
+      <div class="mood-option">
+          <div class="mood-circle" data-mood="bad☹️">☹️</div>
+            <br>
+            <div class="mood-label">BAD DAY</div>
+          </div>
+
+          <div class="mood-option" >
+            <div class="mood-circle" data-mood="neutral😐">😐</div>
+            <br>
+            <div class="mood-label">NEUTRAL DAY</div>
+          </div>
+
+          <div class="mood-option" >
+            <div class="mood-circle" data-mood="good😄">😄</div>
+            <br>
+            <div class="mood-label">GOOD DAY</div>
+          </div>
+
+        </div> 
+
+
+        <br>
+
+        <button id="save-mood-btn">Save Today's Mood</button>
+        <br>
+        <label style="margin-top:16px; display:block;">
+          Visibility:
+          <select id="mood-visibility">
+            <option value="private" selected>Private</option>
+            <option value="share">Share to Circles</option>
+            <option value="public">Public</option>
+          </select>
+        </label>
+        <div
+          id="circle-share-box"
+          class="circle-share-box" >
+          <p style="font-size:16px;">Share to circles:</p>
+          <div id="circle-checkboxes" ></div>
+        </div>
+        <br>
+        <hr>
+        <br>
+        <!-- PAST MOODS (TEMP VIEW) -->
+        <h3>Past Moods</h3>
+        <br>
+        <div id="past-moods">
+        <!-- Later: calendar goes here -->
+        </div>
+
+        <br>
+    </main>
+    </div>
+  
+  
+
+  <script src="js/mood.js" type="module"></script>
+  <script src="js/sidebar.js" type="module"></script>
+</body>
+</html>

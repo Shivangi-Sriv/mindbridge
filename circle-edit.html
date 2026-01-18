@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Edit Circle | MindBridge</title>
+  <link rel="stylesheet" href="css/circle-edit.css">
+</head>
+<body>
+
+  <h2>Edit Circle</h2>
+  <div class="edit-content">
+    <!-- PROFILE IMAGE -->
+    <div style="margin-bottom:16px;">
+      <div id="profile-wrapper" class="profile-wrapper">
+        <img
+          id="profile-preview"
+          style="width:100%; height:100%; object-fit:cover; display:none;"
+        />
+      </div>
+
+      <input type="file" id="profile-input" accept="image/*"><br><br>
+      <button id="remove-profile-btn">Remove Profile Image</button>
+    </div>
+
+    <label>Title</label><br>
+    <input id="title" /><br><br>
+
+    <label>Description</label><br>
+    <textarea id="description" rows="4"></textarea><br><br>
+
+    <label>Tags (comma separated)</label><br>
+    <input id="tags" /><br><br>
+
+    <label>Visibility</label><br>
+    <select id="visibility">
+      <option value="public">Public</option>
+      <option value="private">Private</option>
+    </select><br><br>
+    <hr>
+    <h3>Resources</h3>
+    <input
+      type="text"
+      id="resource-title"
+      placeholder="Resource title"
+    />
+    <br><br>
+
+    <input
+      type="text"
+      id="resource-link"
+      placeholder="https://resource-link"
+    />
+    <br><br>
+    <button id="add-resource-btn">Add Resource</button>
+    <ul id="resource-preview"></ul>
+    <button id="save-btn">Save</button>
+    <button onclick="history.back()">Cancel</button>
+  </div>
+
+  <script src="js/circle-edit.js" type="module"></script>
+</body>
+</html>

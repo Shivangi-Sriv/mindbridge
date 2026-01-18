@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | MindBridge</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="app-header">
+    <div class="header-left">
+      <button id="sidebar-toggle">☰</button>
+    </div>
+
+    <div class="header-center">
+      <span class="header-title active">CREATE YOUR CIRCLE</span>
+    </div>
+
+    <div class="header-right">
+        <button onclick="history.back()">← Back</button>
+    </div>
+  </header>
+
+  <!-- ================= LAYOUT ================= -->
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar open">
+      <div class="sidebar-profile" onclick="window.location.href='profile.html'">
+        <div class="avatar" id="sidebar-avatar"></div>
+        <p id="sidebar-username">username</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item">Dashboard</a>
+        <a href="circles.html" class="nav-item active">Circles</a>
+        <a href="mood.html" class="nav-item">Moods</a>
+        <a href="journal.html" class="nav-item">Journals</a>
+        <a href="posts.html" class="nav-item">Posts</a>
+      </nav>
+
+      <button class="logout-btn" id="logout-btn">Logout</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <h2>Create a Circle</h2>
+      <img
+        id="circle-profile-preview"
+        style="
+          width:80px;
+          height:80px;
+          border-radius:50%;
+          background:#e0e0e0;
+          object-fit:cover;
+          display:block;
+          margin-bottom:12px;
+        "
+      >
+
+      <input type="file" id="circle-profile-input" accept="image/*">
+
+      <button
+        id="remove-profile-btn"
+        type="button"
+        style="display:none;"
+      >
+        Remove Profile Image
+      </button>
+
+      <br><br>
+
+      <input
+        type="text"
+        id="circle-title"
+        placeholder="Circle title"
+      >
+
+      <textarea
+        id="circle-description"
+        rows="4"
+        placeholder="Circle description"
+      ></textarea>
+
+      <input
+        type="text"
+        id="circle-tags"
+        placeholder="Tags (comma separated)"
+      >
+
+      <label>
+        Visibility:
+        <select id="circle-visibility">
+          <option value="public">Public</option>
+          <option value="private">Private</option>
+        </select>
+      </label>
+
+      <br><br>
+
+      <button id="create-circle-btn">Create Circle</button>
+
+
+      
+    </main>
+  </div>
+
+  <script src="js/circle-create.js" type="module"></script>
+  <script src="js/sidebar.js" type="module"></script>
+</body>
+</html>

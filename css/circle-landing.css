@@ -1,0 +1,40 @@
+.circle-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.muted {
+  color: gray;
+  font-size: 14px;
+}
+
+.stats-row {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.stat-card {
+  cursor: pointer;
+  text-align: center;
+}
+
+.join-bar {
+  margin-top: 16px;
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.join-bar button {
+  padding: 8px 14px;
+}
+
+.admin-box {
+  margin-top: 24px;
+  padding: 12px;
+  border: 1px dashed #999;
+  border-radius: 8px;
+}

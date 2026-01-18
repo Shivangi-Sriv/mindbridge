@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>MindBridge | Login</title>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Anton&display=swap" rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+  <h1>MindBridge</h1>
+  <h2>Welcome to MindBridge</h2>
+  <div class="login-container">
+    <!-- SIGN UP SECTION -->
+    <div>
+      <button id="show-signup">SIGN UP</button>
+      <div id="signup-form" style="display:none; margin-top:10px;">
+        <input type="email" id="signup-email" placeholder="Email">
+        <input type="password" id="signup-password" placeholder="Password">
+        <button id="signup-btn">Create Account</button>
+        <button id="signup-back-btn">Back</button>
+      </div>
+    </div>
+    <br><br>
+    <!-- LOGIN SECTION -->
+    <div>
+      <button id="show-login">LOGIN</button>
+      <div id="login-form" style="display:none; margin-top:10px;">
+        <input type="email" id="login-email" placeholder="Email">
+        <input type="password" id="login-password" placeholder="Password">
+        <button id="login-btn">Login</button>
+        <button id="login-back-btn">Back</button>
+      </div>
+    </div>
+  </div>
+  <script src="js/auth.js" type="module"></script>
+</body>
+</html>

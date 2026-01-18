@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Journal | MindBridge</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/journal.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-left">
+      <button id="sidebar-toggle" class="sidebar-toggle">☰</button>
+    </div>
+
+    <div class="header-center">
+      <span class="header-title active">JOURNALS</span>
+    </div>
+
+    <div class="header-right">
+    </div>
+  </header>
+
+  <!-- ================= LAYOUT ================= -->
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar open">
+      <div class="sidebar-profile" onclick="window.location.href='profile.html'">
+        <div class="avatar" id="sidebar-avatar"></div>
+        <p id="sidebar-username">username</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item">Dashboard</a>
+        <a href="circles.html" class="nav-item">Circles</a>
+        <a href="mood.html" class="nav-item">Moods</a>
+        <a href="journal.html" class="nav-item active">Journals</a>
+        <a href="posts.html" class="nav-item">Posts</a>
+      </nav>
+
+      <button class="logout-btn" id="logout-btn">Logout</button>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+      <div class="journal-header">
+      <div>
+        <h2>New Journal Entry</h2>
+        <div id="today-date" class="today-date" ></div>
+      <br><br>
+      </div>
+      </div>
+
+    <div class="journal-top">
+      <div>JOURNAL TITLE</div>
+      <input 
+        type="text" 
+        id="journal-title" 
+        class="journal-title"
+        placeholder="Journal title"
+      >
+      <div>JOURNAL TEXT</div>
+      <textarea 
+        id="journal-body" 
+        rows="15" 
+        placeholder="Write your thoughts here..."
+      ></textarea>
+      <br>
+      <!-- Visibility (TEMP, simple) -->
+      <label>
+        Visibility:
+        <select id="journal-visibility" class="journal-visibility">
+          <option value="private">Private</option>
+          <option value="public">Public</option>
+          <option value="share">Share to Circles</option>
+        </select>
+      </label>
+      <div
+        id="circle-share-box"
+        class="circle-share-box">
+        <p style="font-size:16px;">Share to circles:</p>
+        <div id="circle-checkboxes" ></div>
+      </div>
+      <br>
+
+      <button id="save-journal-btn">Save Journal</button>
+    </div>
+    
+
+    <hr>
+    <br>
+    <h3>My Journals</h3>
+    <br>
+    <div id="journal-list">
+      <!-- Past journals will appear here -->
+    </div>
+
+    <br>
+    </main>
+    </div>
+  <script src="js/journal.js" type="module"></script>
+  <script src="js/sidebar.js" type="module"></script>
+</body>
+</html>
+

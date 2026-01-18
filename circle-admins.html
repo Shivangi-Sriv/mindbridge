@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Circle Admins</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+</head>
+<body>  
+  <header class="app-header">
+    <div class="header-left">
+      <button id="sidebar-toggle">☰</button>
+    </div>
+
+    <div class="header-center">
+      <span class="header-title active">CIRCLE ADMINS</span>
+    </div>
+
+    <div class="header-right">
+      <button onclick="history.back()">← Back</button>
+    </div>
+  </header>
+
+  <div class="app-layout">
+    <aside id="sidebar" class="sidebar open">
+      <div class="sidebar-profile" onclick="window.location.href='profile.html'">
+        <div class="avatar" id="sidebar-avatar"></div>
+        <p id="sidebar-username">username</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item ">Dashboard</a>
+        <a href="circles.html" class="nav-item active">Circles</a>
+        <a href="mood.html" class="nav-item">Moods</a>
+        <a href="journal.html" class="nav-item">Journals</a>
+        <a href="posts.html" class="nav-item">Posts</a>
+      </nav>
+
+      <button class="logout-btn" id="logout-btn">Logout</button>
+    </aside>
+    <main class="main-content">
+      <div id="admins-list">Loading...</div>   
+    </main>
+  </div>
+
+  
+  <script src="js/circle-admins.js" type="module"></script>
+  <script src="js/sidebar.js" type="module"></script>
+</body>
+</html>

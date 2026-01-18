@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Profile | MindBridge</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@800&family=Anton&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/profile.css">
+</head>
+<body>
+  <h2>SET UP YOUR PROFILE</h2>
+  <div class="profile-container">
+    <div class="profile-pic-wrapper">
+      <label for="profile-pic-input">
+        <img 
+          id="profile-pic-preview"
+          class="profile-pic"
+          src=""
+          alt="Profile picture"
+        />
+      </label>
+
+      <input 
+        type="file"
+        id="profile-pic-input"
+        accept="image/*"
+        style="display:none;"
+      />
+
+      <p class="pic-note">Profile picture (optional)</p>
+  </div>
+    <div class="profile-form">
+      <label>
+        Name <span class="required">*</span>
+        <input type="text" id="profile-name" placeholder="Your name">
+      </label>
+      <label>
+        Bio
+        <textarea id="profile-bio" rows="4" placeholder="A short bio"></textarea>
+      </label>
+      <label>
+        Interests (comma separated)
+        <input type="text" id="profile-interests" placeholder="anxiety, productivity, mindfulness">
+      </label>
+      <br>
+      <div class="buttons-profile">
+        <button id="save-profile-btn">Save Profile</button>
+        <button id="logout-btn">Logout</button>
+      </div>
+      
+    </div>
+  </div>
+  <script src="https://unpkg.com/imagekit-javascript/dist/imagekit.min.js"></script>
+  <script src="js/profile.js" type="module"></script>
+</body>
+</html>
+
+

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Circle Feed | MindBridge</title>
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/circle-feed.css">
+  <link rel="stylesheet" href="css/sidebar.css">
+</head>
+<body>
+    <!-- HEADER-->
+  <header class="app-header">
+    <div class="header-left">
+      <button id="sidebar-toggle">☰</button>
+    </div>
+
+    <div class="header-center">
+      <span class="header-title active"> CIRCLE FEED</span>
+    </div>
+
+    <div class="header-right">
+      <button onclick="history.back()">← Back</button>
+    </div>
+  </header>
+
+  <!-- LAYOUT-->
+  <div class="app-layout">
+
+    <!-- SIDEBAR -->
+    <aside id="sidebar" class="sidebar open">
+      <div class="sidebar-profile" onclick="window.location.href='profile.html'">
+        <div class="avatar" id="sidebar-avatar"></div>
+        <p id="sidebar-username">username</p>
+      </div>
+
+      <nav class="sidebar-nav">
+        <a href="dashboard.html" class="nav-item">Dashboard</a>
+        <a href="circles.html" class="nav-item active">Circles</a>
+        <a href="mood.html" class="nav-item">Moods</a>
+        <a href="journal.html" class="nav-item">Journals</a>
+        <a href="posts.html" class="nav-item">Posts</a>
+      </nav>
+
+      <button class="logout-btn" id="logout-btn">Logout</button>
+    </aside>
+    <!--MAIN CONTENT-->
+    <main class="main-content">
+      <div class="circle-heading">
+        <h2 id="circle-title">Circle</h2>
+      </div>
+      
+      <br><br>
+      <div id="circle-top">
+        <h3>Post title</h3>
+        <textarea 
+          id="post-title"  
+          placeholder="Write title"
+        ></textarea>
+        <h3>Post text</h3>
+        <textarea 
+          id="post-text" 
+          rows="4" 
+          placeholder="Write something..."
+        ></textarea>
+
+        <input type="file" id="post-image-input" accept="image/*">
+        <img
+          id="post-image-preview"
+          style="display:none; max-width:100%; border-radius:8px;"
+        >
+        <button id="post-btn">Post</button>
+      </div>
+      <br>
+      <hr>
+      <br>
+      <h3>Posts</h3>
+      <br>
+      <div id="posts"></div>
+
+      <br>
+    </main>
+  </div>   
+  <script src="js/circle-feed.js" type="module"></script>
+  <script src="js/sidebar.js" type="module"></script>
+
+</body>
+</html>
