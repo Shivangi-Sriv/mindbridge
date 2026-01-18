@@ -148,6 +148,7 @@ onAuthStateChanged(auth, async (user) => {
       userRef,
       {
         displayName: name,
+        name: name,
         bio: bioInput.value.trim(),
         interests: interestsInput.value
           .split(",")
